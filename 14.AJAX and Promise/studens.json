@@ -1,0 +1,19 @@
+[
+    {
+        "id": 1,
+        "firstName": "Enes",
+        "lastName" : "Bayram"
+    },{
+        "id": 2,
+        "firstName": "Vusal",
+        "lastName" : "Mammadov"
+    },{
+        "id": 3,
+        "firstName": "Ali",
+        "lastName" : "Camur"
+    },{
+        "id": 4,
+        "firstName": "Mehmet",
+        "lastName" : "Ozdemir"
+    }
+]
